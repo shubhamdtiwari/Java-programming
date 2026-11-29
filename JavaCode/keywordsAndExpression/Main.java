@@ -1,4 +1,4 @@
-package keywordsAndExpression;
+package JavaCode.keywordsAndExpression;
 
 public class Main {
     public static void main(String[] args) {

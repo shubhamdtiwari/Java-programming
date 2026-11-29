@@ -1,4 +1,4 @@
-package Patterns_ques;
+package DSA_topics.Patterns_ques;
 
 public class pattern31 {
 

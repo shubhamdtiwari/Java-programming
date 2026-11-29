@@ -1,4 +1,4 @@
-package BitWiseOpration;
+package DSA_topics.BitWiseOpration;
 
 public class seachingInArray {
     public static void main(String[] args) {

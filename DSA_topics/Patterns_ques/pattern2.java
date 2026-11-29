@@ -1,21 +1,20 @@
-package Patterns_ques;
+package DSA_topics.Patterns_ques;
 
+// *
+// **
+// ***
+// ****
 // *****
 
-// *****
-// *****
-// *****
-// *****
-
-public class pattern1 {
+public class pattern2 {
     public static void main(String[] args) {
-        p1(5);
+        p2(4);
 
     }
 
-    static void p1(int n) {
+    static void p2(int n) {
         for (int row = 1; row <= n; row++) {
-            for (int col = 1; col <= n; col++) {
+            for (int col = 1; col <= row; col++) {
                 System.out.print("* ");
             }
             // when one row is printed, we need to add a newline

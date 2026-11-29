@@ -1,4 +1,4 @@
-package IfKeywordAndCodeBlocks;
+package JavaCode.IfKeywordAndCodeBlocks;
 
 public class MainChallenge {
     public static void main(String[] args) {

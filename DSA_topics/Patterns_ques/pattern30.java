@@ -1,4 +1,4 @@
-package Patterns_ques;
+package DSA_topics.Patterns_ques;
 
 // 30.         1
 //           2 1 2

@@ -1,4 +1,4 @@
-package StatementsWhiteSpaceAndIndenting;
+package JavaCode.StatementsWhiteSpaceAndIndenting;
 
 public class Main {
     public static void main(String[] args) {

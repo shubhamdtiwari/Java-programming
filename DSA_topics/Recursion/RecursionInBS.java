@@ -1,4 +1,4 @@
-package Recursion;
+package DSA_topics.Recursion;
 
 public class RecursionInBS {
     public static void main(String[] args) {
