@@ -1,4 +1,4 @@
-package DSA_topics.Recursion;
+package DSA_topics.Recursion.arrays;
 
 public class sortingOrNot {
     public static void main(String[] args) {
@@ -11,6 +11,6 @@ public class sortingOrNot {
         if(i == arr.length - 1){
             return true;
         }
-        return arr[i] < arr[i + 1] && cheak(arr, i + 1);
+        return arr[i] <= arr[i + 1] && cheak(arr, i + 1);
     }
 }
