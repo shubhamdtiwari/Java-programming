@@ -3,6 +3,7 @@ package DSA_topics.Recursion.subSet;
 public class stream {
     public static void main(String[] args) {
         skip("", "baccsfaa");
+        System.out.println(skipApple("asddfapplefgg"));
     }
     static void skip(String p, String up){
         if(up.isEmpty()){
@@ -30,6 +31,17 @@ public class stream {
            return skip(up.substring(1));
         }else{
             return ch + skip(up.substring(1));
+        }
+    }
+
+    static String skipApple(String up){
+        if(up.isEmpty()){
+            return "";
+        }
+        if(up.startsWith("apple")){
+           return skipApple(up.substring(5));
+        }else{
+            return up.charAt(0) + skipApple(up.substring(1));
         }
     }
 }
