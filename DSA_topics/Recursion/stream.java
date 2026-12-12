@@ -1,4 +1,4 @@
-package DSA_topics.Recursion.subSet;
+package DSA_topics.Recursion;
 
 public class stream {
     public static void main(String[] args) {
