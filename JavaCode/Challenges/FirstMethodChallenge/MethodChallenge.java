@@ -1,4 +1,4 @@
-package JavaCode.FirstMethodChallenge;
+package JavaCode.Challenges.FirstMethodChallenge;
 
 
 public class MethodChallenge {
