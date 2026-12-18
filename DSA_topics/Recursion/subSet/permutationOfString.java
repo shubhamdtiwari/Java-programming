@@ -8,6 +8,7 @@ public class permutationOfString {
 
         ArrayList<String> ans = permutationList("", "acb");
         System.out.println(ans);
+        System.out.println(permutationCount("", "null"));
     }
 
     static void permutation(String p, String up){
@@ -40,5 +41,20 @@ public class permutationOfString {
             ans.addAll(permutationList(f + ch + s, up.substring(1)));
         }
         return ans;
+    }
+
+     static int permutationCount(String p, String up){
+        if(up.length() == 0){
+            return 1;
+        }
+        char ch = up.charAt(0);
+
+        int count = 0;
+        for(int i = 0; i <= p.length(); i++){
+            String f = p.substring(0, i);
+            String s = p.substring(i, p.length());
+            count += permutationCount(f + ch + s, up.substring(1));
+        }
+        return  count;
     }
 }
