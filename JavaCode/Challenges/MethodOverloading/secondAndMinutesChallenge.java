@@ -1,0 +1,27 @@
+package JavaCode.Challenges.MethodOverloading;
+
+
+public class secondAndMinutesChallenge {
+    public static void main(String[] args) {
+        System.out.println(getDurationString(3879));
+    }
+
+    public static String getDurationString(int seconds){
+        int minutes = seconds / 60;
+        int hours = minutes / 60;
+        System.out.println("hours = " + hours);
+
+        int remainingMinutes = minutes % 60;
+        System.out.println("minutes = " + minutes);
+        System.out.println("remainingMinutes = " + remainingMinutes);
+
+        int remainingSeconds = seconds % 60;
+        System.out.println("remainingSeconds = " + remainingSeconds);
+
+        return hours + "h " + remainingMinutes + "m " + remainingSeconds + "s ";
+    }
+
+    public static String getDuratioString(int minutes, int seconds){
+        return "";
+    }
+}
