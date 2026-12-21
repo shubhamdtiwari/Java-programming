@@ -3,16 +3,16 @@ package JavaCode.Challenges.MethodOverloading;
 
 public class secondAndMinutesChallenge {
     public static void main(String[] args) {
-        System.out.println(getDurationString(3879))
+        System.out.println(getDurationString(-3879))
         ;
     }
 
     public static String getDurationString(int seconds){
         if(seconds < 0){
-            return "Invalid data for seconds(" + seconds + "), must be a positive integer value";
+            return "Invalid data for seconds(" + seconds + "), must be a positive integer   value";
         }
         int minutes = seconds / 60;
-        return getDuratioString(minutes, seconds);
+        return getDuratioString(seconds / 60, seconds % 60);
         // if(seconds >= 0){
         // int minutes = seconds / 60;
         // return getDuratioString(minutes, seconds);
@@ -33,6 +33,14 @@ public class secondAndMinutesChallenge {
     }
 
     public static String getDuratioString(int minutes, int seconds){
+
+        if(minutes < 0){
+            return "Invalid data for seconds(" + minutes + "), must be a positive integer value";
+        }
+
+        if(seconds < 0 || seconds > 59){
+            return "Invalid data for seconds(" + seconds + "), must be between 0 and 59";
+        }
         int hours = minutes / 60;
         int remainingMinutes = minutes % 60;
         int remainingSeconds = seconds % 60;
