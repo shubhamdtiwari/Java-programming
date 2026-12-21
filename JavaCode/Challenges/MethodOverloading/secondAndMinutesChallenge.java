@@ -8,12 +8,17 @@ public class secondAndMinutesChallenge {
     }
 
     public static String getDurationString(int seconds){
-        if(seconds >= 0){
+        if(seconds < 0){
+            return "Invalid data for seconds(" + seconds + "), must be a positive integer value";
+        }
         int minutes = seconds / 60;
         return getDuratioString(minutes, seconds);
-        }else{
-            
-        }
+        // if(seconds >= 0){
+        // int minutes = seconds / 60;
+        // return getDuratioString(minutes, seconds);
+        // }else{
+        //     return "Not a valid time input";
+        // }
         // int hours = minutes / 60;
         // // System.out.println("hours = " + hours);
 
