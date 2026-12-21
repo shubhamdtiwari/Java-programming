@@ -8,23 +8,30 @@ public class secondAndMinutesChallenge {
     }
 
     public static String getDurationString(int seconds){
+        if(seconds >= 0){
         int minutes = seconds / 60;
-        int hours = minutes / 60;
-        // System.out.println("hours = " + hours);
+        return getDuratioString(minutes, seconds);
+        }else{
+            
+        }
+        // int hours = minutes / 60;
+        // // System.out.println("hours = " + hours);
 
-        int remainingMinutes = minutes % 60;
-        // System.out.println("minutes = " + minutes);
-        // System.out.println("remainingMinutes = " + remainingMinutes);
+        // int remainingMinutes = minutes % 60;
+        // // System.out.println("minutes = " + minutes);
+        // // System.out.println("remainingMinutes = " + remainingMinutes);
 
-        int remainingSeconds = seconds % 60;
-        // System.out.println("remainingSeconds = " + remainingSeconds);
+        // int remainingSeconds = seconds % 60;
+        // // System.out.println("remainingSeconds = " + remainingSeconds);
 
-        return hours + "h " + remainingMinutes + "m " + remainingSeconds + "s ";
+        // return hours + "h " + remainingMinutes + "m " + remainingSeconds + "s ";
     }
 
     public static String getDuratioString(int minutes, int seconds){
         int hours = minutes / 60;
         int remainingMinutes = minutes % 60;
-        return hours + "h " + remainingMinutes + "m " + seconds + "s ";
+        int remainingSeconds = seconds % 60;
+
+        return hours + "h " + remainingMinutes + "m " + remainingSeconds + "s ";
     }
 }
