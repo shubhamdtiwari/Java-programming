@@ -6,9 +6,16 @@ import java.util.ArrayList;
 
 public class maze {
     public static void main(String[] args) {
-        System.out.println(pathlistWithDiagonal("",3,3));
+        // System.out.println(pathlistWithDiagonal("",3,3));
 
         // pathlistWithDiagonal("", 3, 3);
+
+        boolean[][] board = {
+            {true, true, true},
+            {true, false, true},
+            {true, true, true},
+        };
+        pathRestriction("", board, 0, 0);
     }
 
     static int count(int r, int c){
@@ -83,5 +90,25 @@ public class maze {
 
 
         return list;
+    }
+
+    static void pathRestriction(String p, boolean[][] maze, int r, int c){
+        if(r == maze.length - 1 && c == maze[0].length - 1){
+            System.out.println(p);
+            return;
+        }
+
+        if(!maze[r][c]){
+            return;
+        }
+
+        if(r < maze.length - 1){
+            pathRestriction(p + 'D', maze, r + 1, c);
+        }
+
+        if(c < maze[0].length - 1){
+            pathRestriction(p + 'R', maze, r, c + 1);
+        }
+
     }
 }
